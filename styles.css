@@ -1,0 +1,111 @@
+*{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: sans-serif;
+    overflow-x:hidden;
+}
+nav{
+    background-color: orangered;
+    width:100%;
+    height: auto;
+    position: absolute;
+    top:0;
+    left:0;
+}
+nav ul{
+    list-style: none;
+}
+nav ul li{
+    text-decoration: none;
+    display:inline;
+    padding: 20px;
+    font-size: 30px;
+}
+nav a{
+    text-decoration: none;
+    color:white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style:italic;
+    font-weight: 100;
+    padding: 10px;
+}
+nav a:hover{
+    background-color: #f26060;
+    border-radius: 8px;
+}
+.nav li:first-child{
+    color:aqua;
+}
+.background-button{
+    position: absolute;
+    top: 1in;
+    left: 1in;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: black;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Name{
+    position: absolute;
+    top:2.5in;
+    left:1in;
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: orangered;
+    animation: slideRight 3s ease-out forwards;
+
+}
+.para{
+    position: absolute;
+    top:4in;
+    left:1in;
+    font-size: 20px;
+    width: 600px;
+    line-height: 1.6;
+}
+.para:first-letter{
+    font-size: 30px;
+    font-weight: bold;
+    color: orangered;
+}
+.mypic{
+    position: absolute;
+    top:1in;
+    right:0;
+    border: 5px solid rgb(248, 71, 71);
+    border-radius: 10px;
+}
+.mypic img{
+    width: 400px;
+    height: 100%;
+    border-radius: 10px;
+}
+.socialicons{
+    position: absolute;
+    top: 0.3in;
+    right: 0in;
+    background-color: transparent;
+}
+.socialicons a{
+    color:white;
+    font-size: 30px;
+    margin:20px
+}
+footer{
+    position: absolute;
+    top: 9in;
+    width: 100%;
+    height: 60px;
+    color:black;
+    text-align: center;
+    padding-top: 10px;
+}
+footer a{
+    text-decoration: none;
+    color: black;
+    transition: rtl 2sec;
+}
